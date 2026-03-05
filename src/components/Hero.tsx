@@ -97,12 +97,12 @@ export function Hero() {
         </div>
 
         {/* Hero Cards Grid (Images) */}
-        <div className="relative h-[600px] w-full hidden lg:block">
+        <div className="relative h-[450px] md:h-[500px] lg:h-[600px] w-full mt-12 lg:mt-0">
           <motion.div
             initial={{ opacity: 0, scale: 0.8, rotate: -5 }}
             animate={{ opacity: 1, scale: 1, rotate: 0 }}
             transition={{ duration: 1, type: "spring" }}
-            className="absolute top-10 right-0 w-[350px] h-[450px] rounded-3xl overflow-hidden shadow-2xl z-20 border-8 border-white"
+            className="absolute top-0 lg:top-10 right-0 w-[260px] md:w-[300px] lg:w-[350px] h-[320px] md:h-[380px] lg:h-[450px] rounded-3xl overflow-hidden shadow-2xl z-20 border-8 border-white"
           >
             <img
               src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80"
@@ -115,7 +115,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 100, x: -50 }}
             animate={{ opacity: 1, y: 0, x: 0 }}
             transition={{ duration: 1, delay: 0.2, type: "spring" }}
-            className="absolute bottom-10 left-0 w-[280px] h-[320px] rounded-3xl overflow-hidden shadow-xl z-30 border-8 border-white"
+            className="absolute bottom-0 lg:bottom-10 left-0 w-[180px] md:w-[240px] lg:w-[280px] h-[220px] md:h-[280px] lg:h-[320px] rounded-3xl overflow-hidden shadow-xl z-30 border-8 border-white"
           >
             <img
               src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80"
@@ -129,14 +129,18 @@ export function Hero() {
             initial={{ opacity: 0, scale: 0 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.6, type: "spring", bounce: 0.5 }}
-            className="absolute top-1/2 left-1/4 -translate-y-1/2 -translate-x-1/2 z-40 bg-white/90 backdrop-blur-md rounded-2xl p-4 shadow-xl border border-white/50 flex items-center gap-4"
+            className="absolute top-1/2 left-1/4 -translate-y-1/2 -translate-x-1/4 md:-translate-x-1/2 z-40 bg-white/90 backdrop-blur-md rounded-2xl p-3 md:p-4 shadow-xl border border-white/50 flex items-center gap-3 md:gap-4 scale-75 md:scale-100 origin-left"
           >
-            <div className="bg-[#f5ebe1] p-3 rounded-full text-[#5c4033]">
+            <div className="bg-[#f5ebe1] p-2 md:p-3 rounded-full text-[#5c4033]">
               <Coffee size={24} />
             </div>
             <div>
-              <p className="font-serif font-bold text-[#2c2c2c]">Fresh Daily</p>
-              <p className="text-sm text-[#8c6b5d]">In-house Bakery</p>
+              <p className="font-serif font-bold text-sm md:text-base text-[#2c2c2c]">
+                Fresh Daily
+              </p>
+              <p className="text-xs md:text-sm text-[#8c6b5d]">
+                In-house Bakery
+              </p>
             </div>
           </motion.div>
         </div>

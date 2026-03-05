@@ -20,17 +20,17 @@ const gallery = [
   },
   {
     src: "https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&q=80",
-    className: "col-span-12 md:col-span-6 h-[300px]",
+    className: "col-span-12 md:col-span-6 h-[250px] md:h-[300px]",
     alt: "Rustic Pizza Dining",
   },
   {
     src: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80",
-    className: "col-span-12 md:col-span-6 h-[300px]",
+    className: "col-span-12 md:col-span-6 h-[250px] md:h-[300px]",
     alt: "Cafe Ambience",
   },
   {
     src: "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80",
-    className: "col-span-12 h-[400px]",
+    className: "col-span-12 h-[250px] md:h-[400px]",
     alt: "Coffee Beans",
   },
 ];
