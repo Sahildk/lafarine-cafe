@@ -5,23 +5,33 @@ import { motion } from "framer-motion";
 const gallery = [
   {
     src: "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80",
-    className: "col-span-12 md:col-span-8 row-span-2 h-[400px] md:h-[600px]",
+    className: "col-span-12 md:col-span-8 row-span-2 h-[400px] md:h-full",
     alt: "Cafe Interior Ambience",
   },
   {
     src: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80",
-    className: "col-span-6 md:col-span-4 h-[250px] md:h-auto",
+    className: "col-span-6 md:col-span-4 h-[250px] md:h-[300px]",
     alt: "Coffee Art",
   },
   {
     src: "https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?auto=format&fit=crop&q=80",
-    className: "col-span-6 md:col-span-4 h-[250px] md:h-auto",
+    className: "col-span-6 md:col-span-4 h-[250px] md:h-[300px]",
     alt: "Bakery Pastries",
   },
   {
     src: "https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&q=80",
-    className: "col-span-12 h-[300px]",
+    className: "col-span-12 md:col-span-6 h-[300px]",
     alt: "Rustic Pizza Dining",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80",
+    className: "col-span-12 md:col-span-6 h-[300px]",
+    alt: "Cafe Ambience",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80",
+    className: "col-span-12 h-[400px]",
+    alt: "Coffee Beans",
   },
 ];
 
